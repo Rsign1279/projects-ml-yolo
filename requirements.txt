@@ -1,0 +1,5 @@
+kagglehub
+numpy
+opencv-python
+pyserial
+ultralytics
